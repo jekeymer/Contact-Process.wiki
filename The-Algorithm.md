@@ -1,4 +1,4 @@
-**The Monte Carlo** method implemented start by normalizing rates. 
+**The Monte Carlo** method implemented by the algorithm start by normalizing rates and then normalizing so to have only one parameter: dead_rate. So in one dt, dead_rate*dt is a probability.
 
 The process has two parameters: (i) birth and (ii) dead rates. 
 
