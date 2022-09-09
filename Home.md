@@ -4,7 +4,7 @@ The process works by spreading (infecting) discrete chunks of space, (sites, loc
 
 DISCRETE SPATIAL STRUCTURE:
 
-We consider a 2D lattice (periodic boundary conditions; a 256 x 256 sites torus) representing spatial locations which can be in two discrete states; sites are either **vacant** (_state 0_) or **occupied** (_state 1_). Lattice sites which are occupied can locally go extinct (die at some rate/with some probability) and turn vacant or, if already empty, be colonized by adjacent occupied sited with a probability proportional to the local occupancy.
+We consider a 2D Lattice (periodic boundary conditions; a 256 x 256 sites torus) representing spatial locations which can be in two discrete states; sites are either **vacant** (_State 0_) or **occupied** (_State 1_). Lattice sites which are occupied can locally go extinct (die at some rate/with some probability) and turn vacant or, if already empty, be colonized by adjacent occupied sited with a probability proportional to the local occupancy.
 
 _[Stochastic Spatial Models: A User's Guide to Ecological Applications](https://doi.org/10.1098/rstb.1994.0028)_ 
 **by Durrett and Levin, 1998**.
