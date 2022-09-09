@@ -1,8 +1,6 @@
 The **Contact process** is a general stochastic model for spatial spread. Applications include the growth of bacterial colonies, human cities, tumors, etc.
 
-The process works by spreading (infecting) discrete chunks of space, (sites, locations, hosts, etc) and transforming them from vacant to occupied (discrete state) in continuos time (rates of colonization/birth/infection and extinction/death/recovery). The lattice can also be seen as a population of replicating particles/sites which can die (go extinct locally) and/or, through birth process, colonize near-by vacant locations. It is a model which allows us to study the implications adjacency relationships (access, spatial structure) have in determining the long-term structure of birth-death process. Mathematically the systems corresponds to an Interacting Particle System.
-
-[https://en.wikipedia.org/wiki/Interacting_particle_system](https://en.wikipedia.org/wiki/Interacting_particle_sysem)
+The process works by spreading (infecting) discrete chunks of space, (sites, locations, hosts, etc) and transforming them from vacant to occupied (discrete state) in continuos time (rates of colonization/birth/infection and extinction/death/recovery). The lattice can also be seen as a population of replicating particles/sites which can die (go extinct locally) and/or, through birth process, colonize near-by vacant locations. It is a model which allows us to study the implications adjacency relationships (access, spatial structure) have in determining the long-term structure of birth-death process. Mathematically the systems corresponds to an [Interacting Particle System](https://en.wikipedia.org/wiki/Interacting_particle_system).
 
 
 SPATIAL STRUCTURE OF THE MODEL:
