@@ -5,4 +5,4 @@ Before normalizing rates, the birth-dead process has two parameters which are po
 
 As events (birth and dead) are stochastic, we cannot update the Lattice in any particular order as our choice will affect (bias) the spatial process. To avoid this, in one <math>dt</math>, we need to visit all sites in the lattice with equal probability (almost all sites once). So as long the simulation is running, to implement 1 tick of the clock **repeat** for as many as sites in the Lattice:
 
-1.- Pick a site at random (thus with random spatial coordinates). We call this site, the _focal site_.
+1.- Pick a site at random (spatial coordinates). We call this site, the _focal site_.
