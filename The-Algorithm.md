@@ -17,5 +17,6 @@ As events (birth and dead) are stochastic, we cannot update the Lattice in any p
 
     3.1.- pick a random neighbor from the possible four. We call this site, the _random neighbor_.
         If _random neighbor_ is occupied, flip the state of the _focal site_ to occupied (accept); 
-        If not, leave the _focal site_ as it is (reject).
-                
+        If not, leave the _focal site_ as it is (reject).  
+
+4.- Go back to 1 and repeat as many times as sites on the Lattice. Then almost all have been visited once on average (a few none or twice). Once this number of _focal sites_ have been visited, one <math>dt</math> has taken place.
