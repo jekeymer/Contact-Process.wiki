@@ -1,5 +1,5 @@
 **The Monte Carlo** method implemented by the algorithm start by normalizing rates and then normalizing so to have only one parameter: 
-dead_rate. 
+dead_rate, corresponding to a number between 0 and 1, representing a probability. 
 
 So we want that in one <math>dt</math> unit of time, <math>(dead_rate)dt</math> is a probability.
 
