@@ -5,7 +5,7 @@ The process works by spreading (infecting) discrete chunks of space, (sites, loc
 
 SPATIAL STRUCTURE OF THE MODEL:
 
-We conside a 2D lattice (periodic boundary conditions; a torus) representing sp atial locations which can be either **vacant** (state 0) or **occupied** (state 1). Lattice sites which are occupied can locally go exting (die at some rate/with some probability) and turn vacant or, if a;ready empty, be colonized by adjacent occupied sited with a probability proportional to the local occupancy.
+We conside a 2D lattice (periodic boundary conditions; a torus) representing sp atial locations which can be either **vacant** (state 0) or **occupied** (state 1). Lattice sites which are occupied can locally go extinct (die at some rate/with some probability) and turn vacant or, if already empty, be colonized by adjacent occupied sited with a probability proportional to the local occupancy.
 
 For a mathematical description of the stochastic process
 
