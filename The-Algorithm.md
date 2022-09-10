@@ -10,13 +10,13 @@ As events (birth and dead) are stochastic, we cannot update the Lattice in any p
 2.- If the _focal site_ is occupied (State 1):  
 
     2.1.- pick a uniform random number in [0,1]; 
-        If it is smaller than dead_rate, flip the state of the _focal site_ to vacant (accept); 
+        If it is smaller than dead_rate, flip the state of the focal site to vacant (accept); 
         If not, leave it as it is (reject).
 
 3.- If the _focal site_ is vacant (State 0):
 
-    3.1.- pick a random neighbor from the possible four. We call this site, the _random neighbor_.
-        If _random neighbor_ is occupied, flip the state of the _focal site_ to occupied (accept); 
-        If not, leave the _focal site_ as it is (reject).  
+    3.1.- pick a random neighbor from the possible four. We call this site, the random neighbor.
+        If random neighbor is occupied, flip the state of the focal site to occupied (accept); 
+        If not, leave the focal site as it is (reject).  
 
 4.- Go back to 1 and repeat as many times as there are sites on the Lattice (256 x 256). Then almost all have been visited once on average (a few none or twice). Once this number of _focal sites_ have been visited, one <math>dt</math> has taken place and the lattice has been updated in an isotropic fashion.
