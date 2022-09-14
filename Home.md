@@ -1,3 +1,7 @@
+# Contact Process App
+
+![Contact Process App](https://github.com/jekeymer/Contact-Process/blob/master/contact_2.png)
+
 The **Contact process** is a general stochastic [model](https://en.wikipedia.org/wiki/Contact_process_(mathematics)) for spatial spread. Applications include the growth of bacterial colonies, human cities, tumors, etc.
 
 **The process** works by spreading (infecting) discrete chunks of space, (sites, locations, hosts, etc) and transforming them from vacant to occupied (discrete state) in continuous time (rates of colonization/birth/infection and extinction/death/recovery). The lattice can also be seen as a population of replicating particles/sites which can die (go extinct locally) and/or, through birth process, **colonize _near-by_ vacant locations**. It is a useful model to study the implications adjacency relationships (access, spatial structure) have in determining the long-term behavior of spatially-distributed birth-death (infection-recovery) process. Mathematically such stochastic process corresponds to an [interacting particle system](https://en.wikipedia.org/wiki/Interacting_particle_system). For an introduction read,  
